@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Become a Sponsor | Your Brand</title>
+  <meta name="description" content="Partner with Your Brand to reach an engaged audience, build visibility, and support a high-impact community." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0b1220;
+      --ink: #101828;
+      --muted: #5b6577;
+      --line: #e5e9f0;
+      --bg: #f7f9fc;
+      --white: #ffffff;
+      --brand: #4f46e5;
+      --brand-dark: #3730a3;
+      --brand-soft: #eef2ff;
+      --gold: #f59e0b;
+      --success: #16a34a;
+      --radius: 18px;
+      --shadow: 0 18px 50px rgba(15, 23, 42, .10);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1140px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 88px 0;
+    }
+
+    .section-head {
+      max-width: 720px;
+      margin: 0 auto 48px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 6vw, 4.4rem);
+      font-weight: 800;
+    }
+
+    h2 {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      font-weight: 800;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .lead {
+      font-size: 1.15rem;
+      color: var(--muted);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 54px;
+      padding: 15px 28px;
+      border: 0;
+      border-radius: 999px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+      color: var(--white);
+      box-shadow: 0 12px 30px rgba(79, 70, 229, .28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 38px rgba(79, 70, 229, .36);
+    }
+
+    .btn-light {
+      background: rgba(255,255,255,.12);
+      color: var(--white);
+      border: 1px solid rgba(255,255,255,.28);
+    }
+
+    .btn-light:hover {
+      background: rgba(255,255,255,.2);
+    }
+
+    .btn:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 3px;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 24px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      color: white;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--brand), #7c3aed);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--brand-dark);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      color: white;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(124,58,237,.55), transparent 34%),
+        radial-gradient(circle at 10% 85%, rgba(56,189,248,.38), transparent 40%),
+        linear-gradient(135deg, #0b1220 0%, #111a33 48%, #1e1b4b 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      padding: 108px 0 112px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 16px;
+      border: 1px solid rgba(255,255,255,.22);
+      border-radius: 999px;
+      background: rgba(255,255,255,.09);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .hero p {
+      margin-top: 22px;
+      max-width: 580px;
+      color: rgba(255,255,255,.78);
+      font-size: 1.13rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 48px;
+    }
+
+    .stat {
+      padding: 18px;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 16px;
+      background: rgba(255,255,255,.07);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.65rem;
+      font-weight: 800;
+    }
+
+    .stat span {
+      font-size: 13px;
+      color: rgba(255,255,255,.68);
+    }
+
+    .hero-card {
+      padding: 28px;
+      border-radius: 24px;
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(255,255,255,.20);
+      box-shadow: 0 30px 80px rgba(0,0,0,.28);
+    }
+
+    .hero-card h3 {
+      color: white;
+      margin-bottom: 18px;
+    }
+
+    .value-row {
+      display: flex;
+      gap: 13px;
+      align-items: flex-start;
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(255,255,255,.13);
+    }
+
+    .value-row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .check {
+      flex: 0 0 auto;
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: rgba(52,211,153,.2);
+      color: #6ee7b7;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .value-row p {
+      margin: 0;
+      color: rgba(255,255,255,.82);
+      font-size: 15px;
+    }
+
+    .trust-bar {
+      padding: 28px 0;
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .trust-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .trust-label {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      flex-wrap: wrap;
+    }
+
+    .partner-logo {
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: #98a2b3;
+      letter-spacing: -.02em;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      padding: 30px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: 0 8px 26px rgba(15,23,42,.05);
+    }
+
+    .icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-size: 22px;
+      margin-bottom: 18px;
+    }
+
+    .card p {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .impact {
+      background: var(--navy);
+      color: white;
+    }
+
+    .impact .section-head {
+      color: white;
+    }
+
+    .impact .lead {
+      color: rgba(255,255,255,.72);
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .impact-card {
+      padding: 28px;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.06);
+      text-align: center;
+    }
+
+    .impact-card strong {
+      display: block;
+      font-size: 2.3rem;
+      font-weight: 800;
+      color: #a5b4fc;
+    }
+
+    .impact-card span {
+      color: rgba(255,255,255,.7);
+      font-size: 14px;
+    }
+
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .package {
+      position: relative;
+      padding: 32px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--white);
+      box-shadow: 0 8px 26px rgba(15,23,42,.05);
+    }
+
+    .package.featured {
+      border: 2px solid var(--brand);
+      box-shadow: 0 22px 55px rgba(79,70,229,.17);
+      transform: translateY(-8px);
+    }
+
+    .package-tag {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: var(--brand);
+      color: white;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .package h3 {
+      font-size: 1.35rem;
+    }
+
+    .package .price {
+      margin: 14px 0 4px;
+      font-size: 2.4rem;
+      font-weight: 800;
+      letter-spacing: -.03em;
+    }
+
+    .package .price span {
+      font-size: .95rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .package ul {
+      margin: 22px 0 28px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .package li {
+      display: flex;
+      gap: 10px;
+      padding: 9px 0;
+      color: #344054;
+      font-size: 15px;
+    }
+
+    .package li::before {
+      content: "✓";
+      color: var(--success);
+      font-weight: 800;
+    }
+
+    .package .btn {
+      width: 100%;
+    }
+
+    .quote-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .quote {
+      padding: 30px;
+      border-radius: var(--radius);
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+
+    .stars {
+      color: var(--gold);
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .quote p {
+      margin: 14px 0 20px;
+      color: #344054;
+    }
+
+    .person {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .avatar {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-weight: 800;
+    }
+
+    .person strong {
+      display: block;
+      font-size: 15px;
+    }
+
+    .person span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .form-card {
+      max-width: 780px;
+      margin: auto;
+      padding: 38px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-height: 52px;
+      padding: 14px 16px;
+      border: 1px solid #d0d5dd;
+      border-radius: 12px;
+      font: inherit;
+      color: var(--ink);
+      background: #fbfcfe;
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    input:hover,
+    select:hover,
+    textarea:hover {
+      border-color: #98a2b3;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--brand);
+      background: white;
+      box-shadow: 0 0 0 4px rgba(79,70,229,.11);
+    }
+
+    .form-note {
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .form-success {
+      display: none;
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #ecfdf5;
+      color: #065f46;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .footer {
+      padding: 52px 0;
+      background: var(--navy);
+      color: rgba(255,255,255,.72);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer .logo {
+      color: white;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 22px;
+      font-size: 14px;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    @media (max-width: 940px) {
+      .section {
+        padding: 66px 0;
+      }
+
+      .hero-inner,
+      .grid-3,
+      .packages,
+      .quote-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-inner {
+        padding: 78px 0;
+        gap: 42px;
+      }
+
+      .package.featured {
+        transform: none;
+      }
+
+      .impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .container {
+        width: min(100% - 32px, 1140px);
+      }
+
+      .hero-stats,
+      .impact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-card {
+        padding: 24px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="#top" aria-label="Your Brand home">
+        <span class="logo-mark">YB</span>
+        Your Brand
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#benefits">Why Sponsor</a>
+        <a href="#audience">Audience</a>
+        <a href="#packages">Packages</a>
+        <a href="#testimonials">Partners</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn-primary" href="#contact">Become a Sponsor</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <span class="hero-badge">● Now accepting 2027 partners</span>
+          <h1>Put your brand in front of an engaged, high-value audience.</h1>
+          <p>
+            Partner with <strong>Your Brand</strong> to reach [audience type], increase brand awareness,
+            generate qualified leads, and demonstrate meaningful community impact.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Request Sponsorship Deck</a>
+            <a class="btn btn-light" href="#packages">View Packages</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>25K+</strong>
+              <span>Monthly audience reach</span>
+            </div>
+            <div class="stat">
+              <strong>18K</strong>
+              <span>Engaged community members</span>
+            </div>
+            <div class="stat">
+              <strong>92%</strong>
+              <span>Partner satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Sponsor benefits preview">
+          <h3>What sponsors receive</h3>
+          <div class="value-row">
+            <span class="check">✓</span>
+            <p>Premium logo placement across event, digital, and community channels</p>
+          </div>
+          <div class="value-row">
+            <span class="check">✓</span>
+            <p>Direct access to an engaged, relevant audience</p>
+          </div>
+          <div class="value-row">
+            <span class="check">✓</span>
+            <p>Branded content, speaking opportunities, and lead-generation options</p>
+          </div>
+          <div class="value-row">
+            <span class="check">✓</span>
+            <p>Transparent reporting on reach, engagement, and campaign performance</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust-bar" aria-label="Trusted by partners">
+      <div class="container trust-inner">
+        <span class="trust-label">Trusted by leading partners</span>
+        <div class="logo-row">
+          <span class="partner-logo">Partner One</span>
+          <span class="partner-logo">Partner Two</span>
+          <span class="partner-logo">Partner Three</span>
+          <span class="partner-logo">Partner Four</span>
+          <span class="partner-logo">Partner Five</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="benefits">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Why partner with us</span>
+          <h2>Sponsorship built for real brand outcomes</h2>
+          <p class="lead">
+            We make partnership simple, visible, and measurable—so your investment supports both
+            brand awareness and business results.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon">🎯</div>
+            <h3>Reach the right audience</h3>
+            <p>
+              Connect with [describe your audience: professionals, students, families, local customers,
+              industry leaders] through channels they already trust.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">📈</div>
+            <h3>Build visible credibility</h3>
+            <p>
+              Your logo and brand message appear across our website, event materials, social media,
+              email communications, and community activations.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🤝</div>
+            <h3>Create meaningful impact</h3>
+            <p>
+              Support programs that deliver measurable value to our community while aligning your
+              brand with a trusted, purpose-driven organization.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section impact" id="audience">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Audience & reach</span>
+          <h2>Transparent numbers you can evaluate</h2>
+          <p class="lead">
+            We provide clear audience insights so sponsors can understand the opportunity before committing.
+          </p>
+        </div>
+
+        <div class="impact-grid">
+          <div class="impact-card">
+            <strong>25,000+</strong>
+            <span>Monthly website visitors</span>
+          </div>
+          <div class="impact-card">
+            <strong>18,000+</strong>
+            <span>Email and community members</span>
+          </div>
+          <div class="impact-card">
+            <strong>120K+</strong>
+            <span>Annual social impressions</span>
+          </div>
+          <div class="impact-card">
+            <strong>45+</strong>
+            <span>Events and activations yearly</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Sponsorship packages</span>
+          <h2>Choose the partnership that fits your goals</h2>
+          <p class="lead">
+            Every package can be tailored to your objectives, budget, and preferred level of visibility.
+          </p>
+        </div>
+
+        <div class="packages">
+          <article class="package">
+            <h3>Community Supporter</h3>
+            <div class="price">$500 <span>/ event</span></div>
+            <p class="lead">Ideal for local brands beginning their partnership journey.</p>
+            <ul>
+              <li>Logo on event webpage</li>
+              <li>Recognition in event communications</li>
+              <li>2 social media mentions</li>
+              <li>Post-event impact summary</li>
+            </ul>
+            <a class="btn btn-primary" href="#contact">Choose Supporter</a>
+          </article>
+
+          <article class="package featured">
+            <span class="package-tag">Most popular</span>
+            <h3>Growth Partner</h3>
+            <div class="price">$2,500 <span>/ campaign</span></div>
+            <p class="lead">Best for brands seeking stronger visibility and audience engagement.</p>
+            <ul>
+              <li>Premium logo placement</li>
+              <li>Featured social media campaign</li>
+              <li>Newsletter brand feature</li>
+              <li>Booth or activation opportunity</li>
+              <li>Lead-capture support</li>
+              <li>Performance report</li>
+            </ul>
+            <a class="btn btn-primary" href="#contact">Choose Growth</a>
+          </article>
+
+          <article class="package">
+            <h3>Strategic Partner</h3>
+            <div class="price">Custom</div>
+            <p class="lead">For organizations seeking a long-term, high-impact collaboration.</p>
+            <ul>
+              <li>Title or presenting sponsorship</li>
+              <li>Multi-channel brand campaign</li>
+              <li>Speaking or workshop opportunity</li>
+              <li>Custom co-branded content</li>
+              <li>Dedicated partnership manager</li>
+              <li>Detailed ROI reporting</li>
+            </ul>
+            <a class="btn btn-primary" href="#contact">Request Proposal</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Partner feedback</span>
+          <h2>Trusted by organizations that value impact</h2>
+        </div>
+
+        <div class="quote-grid">
+          <article class="quote">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>
+              “The partnership gave our brand excellent exposure and connected us with exactly the
+              audience we wanted to reach.”
+            </p>
+            <div class="person">
+              <span class="avatar">A</span>
+              <div>
+                <strong>Alex Morgan</strong>
+                <span>Marketing Lead, Partner One</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="quote">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>
+              “Professional communication, clear reporting, and a genuinely engaged community made
+              this an easy partnership to renew.”
+            </p>
+            <div class="person">
+              <span class="avatar">S</span>
+              <div>
+                <strong>Sofia Reed</strong>
+                <span>Brand Manager, Partner Two</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="quote">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>
+              “We saw meaningful engagement from the campaign and appreciated the transparency
+              throughout the sponsorship process.”
+            </p>
+            <div class="person">
+              <span class="avatar">D</span>
+              <div>
+                <strong>Daniel Cole</strong>
+                <span>Founder, Partner Three</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Start a partnership</span>
+          <h2>Let’s create a sponsorship that works for your brand</h2>
+          <p class="lead">
+            Share a few details and our partnerships team will send the sponsorship deck,
+            audience insights, and available opportunities.
+          </p>
+        </div>
+
+        <form class="form-card" id="sponsorForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required placeholder="Jane Smith" />
+            </div>
+
+            <div class="field">
+              <label for="company">Company / brand</label>
+              <input id="company" name="company" type="text" autocomplete="organization" required placeholder="Company name" />
+            </div>
+
+            <div class="field">
+              <label for="email">Work email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required placeholder="jane@company.com" />
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number <span aria-hidden="true">(optional)</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 00000 00000" />
+            </div>
+
+            <div class="field full">
+              <label for="interest">Sponsorship interest</label>
+              <select id="interest" name="interest" required>
+                <option value="">Select an option</option>
+                <option>Community Supporter</option>
+                <option>Growth Partner</option>
+                <option>Strategic Partner</option>
+                <option>Custom partnership</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label for="message">Tell us about your goals</label>
+              <textarea id="message" name="message" required placeholder="Tell us about your brand, target audience, campaign goals, and preferred budget range."></textarea>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" type="submit" style="width:100%; margin-top:22px;">
+            Request Sponsorship Information
+          </button>
+
+          <p class="form-note">
+            We respect your privacy. Your information will only be used to respond to your sponsorship inquiry.
+          </p>
+
+          <p class="form-success" id="formSuccess" role="status">
+            Thank you. Your sponsorship inquiry has been received. We’ll respond within 1–2 business days.
+          </p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark">YB</span>
+        Your Brand
+      </a>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#benefits">Why Sponsor</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p>© <span id="year"></span> Your Brand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('sponsorForm');
+    const success = document.getElementById('formSuccess');
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      // Replace this with Formspree, EmailJS, Google Forms, or your backend API.
+      success.style.display = 'block';
+      form.reset();
+      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  </script>
+</body>
+</html>
